@@ -1,0 +1,6 @@
+{
+  "name": "CanarySMS",
+  "description": "Self-hosted Android SMS Gateway with HTTP API and Cloudflare Tunnel support",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
