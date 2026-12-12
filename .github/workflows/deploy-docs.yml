@@ -59,6 +59,9 @@ jobs:
       - name: Install locked dependencies
         working-directory: docs
         run: npm ci
+      - name: Build VitePress site
+        working-directory: docs
+        run: npm run docs:build
       - name: Check Cloudflare credentials without exposing values
         id: credentials
         env:
